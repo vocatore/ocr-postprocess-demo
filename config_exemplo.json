@@ -1,0 +1,21 @@
+{
+  "image_processing": {
+    "target_height": 1000,
+    "enhance_contrast_factor": 1.8,
+    "denoise": true,
+    "binarization_method": "adaptive",
+    "correct_skew_enabled": true,
+    "morphological_op": "opening"
+  },
+  "ocr_extraction": {
+    "language": "por",
+    "min_confidence": 40.0,
+    "test_multiple_languages": false,
+    "languages": ["por", "eng"]
+  },
+  "text_processing": {
+    "remove_accents": false,
+    "normalize_case_method": "sentence",
+    "fix_line_breaks": true
+  }
+}
